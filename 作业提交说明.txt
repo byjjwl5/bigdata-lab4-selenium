@@ -1,0 +1,25 @@
+大数据采集与处理 实验4（动态网页爬取 / Selenium）作业提交说明
+========================================================
+
+一、需要提交的材料
+1. 实验报告：大数据采集与处理实验报告-4-已完成.docx（已填写完整，含代码与截图）
+   —— 提交前请打开首页表格填写自己的"姓名、学号、班级"，并按老师要求把文件名改为
+      大数据采集与处理实验报告-4-姓名-学号-班级.docx
+2. 源代码：baidu_search.py（案例1 自动检索）、ruanke_ranking.py（案例2 排名翻页爬取）
+3. 运行结果：data/search_result.txt（9条检索结果）、data/shanghairanking.csv（150条排名数据）
+4. 截图：screenshots/search_result.png、screenshots/ruanke_ranking.png
+5. GitHub 仓库链接：https://github.com/byjjwl5/bigdata-lab4-selenium
+
+二、作业要求完成情况（模板"任选其二"）
+- 案例1：Selenium 自动打开搜索首页、输入关键词、自动检索并输出结果
+  （教材原题为百度首页；因百度对自动化浏览器弹出安全验证码，改用必应完成相同流程，代码结构一致，保留百度分支）
+- 案例2：利用 Selenium 模拟鼠标点击翻页，爬取软科中国大学排名 5 页共 150 条数据并存入 CSV
+
+三、手工截图与标注（作业硬性要求，需本人完成）
+1. 报告"三、实验内容与完成情况"中已贴出主要代码与两张运行截图。请按老师要求，
+   对代码截图并用红框标注关键语句（定义请求/输入关键词、发送请求/检索、存储数据）。
+2. 打开 screenshots/ 下的图片或自己运行程序，确认与报告中的截图一致。
+
+四、运行环境
+- Python 3 + selenium 4（pip install -r requirements.txt）
+- Edge 浏览器（Selenium 4 的 Selenium Manager 会自动下载匹配版本的驱动，无需手动配置 msedgedriver）
