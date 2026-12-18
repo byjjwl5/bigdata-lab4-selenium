@@ -1,0 +1,20 @@
+搜索引擎自动检索结果（关键词：Python网络爬虫）
+============================================================
+1. Python爬虫史上超详细讲解（零基础入门，老年人都看的懂）
+   https://blog.csdn.net/ChenBinBini/article/details/109739116
+2. 一篇最全Python 爬虫超详细讲解（零基础入门,适合小白）
+   https://blog.csdn.net/likuoelie/article/details/156732808
+3. 使用 Python 实现一个简单的 web 爬虫 | 菜鸟教程
+   https://www.runoob.com/python3/python-web-crawler.html
+4. Python 爬虫介绍 - 菜鸟教程
+   https://www.runoob.com/w3cnote/python-spider-intro.html
+5. Python网络爬虫程序技术_深圳信息职业技术大学
+   https://www.icourse163.org/course/ZIIT-1002925008
+6. 【愚公系列】《Python网络爬虫从入门到精通》001-初识 ...
+   https://cloud.tencent.com/developer/article/2539370
+7. 使用Python从零开始编写网络爬虫爬取网页数据与下载图片 ...
+   https://developer.aliyun.com/article/1635042
+8. 【愚公系列】《Python网络爬虫从入门到精通》049-了解 ...
+   https://cloud.tencent.com/developer/article/2589336
+9. Python网络数据采集
+   https://www.tup.tsinghua.edu.cn/upload/books/yz/109349-01.pdf
